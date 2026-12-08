@@ -22,10 +22,4 @@ informações abaixo.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="C" height="40" />
 </p>
 
----
 
-### 📊 Estatísticas
-
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=FelpsVM&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br)
-
-![Linguagens mais utilizadas](https://github-readme-stats.vercel.app/api/top-langs/?username=FelpsVM&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9)
