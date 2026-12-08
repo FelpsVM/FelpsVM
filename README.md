@@ -2,19 +2,19 @@
 
 **`Desenvolvedor FullStack`**
 
-Me chamo Felipe Vieira Mariano, tenho 16 anos e sou natural de São Paulo. Cursando o Ensino Médio no IFSP, om curso técnico em eletrônica. Atualmente, estou cursando a CS50X. Sou apaixonado por tecnologia e se precisar, pode me contactar pelo   <a href="mailto:contatorafaballerini@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>, ou pelo Instagram, com o perfil chamado <a href="https://instagram.com/rafaballerini" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>.
-    <a href="https://github.com/Larissakich?tab=repositories&sort=stargazers">
+Me chamo Felipe Vieira Mariano, tenho 16 anos e sou natural de São Paulo. Cursando o Ensino Médio no IFSP, om curso técnico em eletrônica. Atualmente, estou cursando a CS50X. Sou apaixonado por tecnologia, você pode me avaliar e contactar pelas informações presentes abaixo. <a href="mailto:femariano77@outlook.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a><a href="https://instagram.com/felipe_vmariano" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>.
+    <a href="https://github.com/FelpsVM?tab=repositories&sort=stargazers">
         <img 
             alt="Total de estrelas" 
             title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/Larissakich?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
+            src="https://custom-icon-badges.demolab.com/github/stars/FelpsVM?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
         />
     </a>
-    <a href="https://github.com/Larissakich?tab=followers">
+    <a href="https://github.com/FelpsVM?tab=followers">
         <img 
             alt="Seguidores" 
             title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/Larissakich?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
+            src="https://custom-icon-badges.demolab.com/github/followers/FelpsVM?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
         />
     </a>
 </p>
