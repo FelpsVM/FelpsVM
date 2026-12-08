@@ -1,160 +1,48 @@
-# 👩🏻‍💻 Felipe Vieira Mariano
+# 👨🏻‍💻 Felipe Vieira Mariano
 
 **`Desenvolvedor FullStack`**
 
-Me chamo Felipe Vieira Mariano, tenho 16 anos e sou natural de São Paulo. Cursando o Ensino Médio no IFSP, om curso técnico em eletrônica. Atualmente, estou cursando a CS50X. Sou apaixonado por tecnologia, você pode me avaliar e contactar pelas informações presentes ao lado.     <a href="mailto:femariano77@outlook.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a><a href="https://instagram.com/felipe_vmariano" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>.
-    <a href="https://github.com/FelpsVM?tab=repositories&sort=stargazers">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/FelpsVM?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/FelpsVM?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/FelpsVM?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
-</p>
+Me chamo Felipe Vieira Mariano, sou natural de São Paulo e curso o Ensino Médio integrado ao técnico em Eletrônica no IFSP. Atualmente, também estou estudando pelo CS50x. Sou apaixonado por tecnologia e desenvolvimento de software. Você pode entrar em contato comigo pelas informações abaixo.
+
+\<p align="left">
+&#x20;   \<a href="mailto\:femariano77\@outlook.com">
+&#x20;       \<img src="[https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-333333?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail">
+&#x20;   \</a>
+&#x20;   \<a href="[https://instagram.com/felipe_vmariano](https://instagram.com/felipe_vmariano)" target="\_blank">
+&#x20;       \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram">
+&#x20;   \</a>
+&#x20;   \<a href="[https://github.com/FelpsVM?tab=repositories&sort=stargazers](https://github.com/FelpsVM?tab=repositories\&sort=stargazers)">
+&#x20;       \<img src="[https://custom-icon-badges.demolab.com/github/stars/FelpsVM?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas](https://custom-icon-badges.demolab.com/github/stars/FelpsVM?color=55960c\&style=for-the-badge\&labelColor=488207\&logo=star\&label=estrelas)" alt="Estrelas">
+&#x20;   \</a>
+&#x20;   \<a href="[https://github.com/FelpsVM?tab=followers](https://github.com/FelpsVM?tab=followers)">
+&#x20;       \<img src="[https://custom-icon-badges.demolab.com/github/followers/FelpsVM?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white](https://custom-icon-badges.demolab.com/github/followers/FelpsVM?color=236ad3\&labelColor=1155ba\&style=for-the-badge\&logo=github\&label=Seguidores\&logoColor=white)" alt="Seguidores">
+&#x20;   \</a>
+\</p>
 
 ---
 
 ### 🤖 Linguagens e Tecnologias
 
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="TypeScript"
-    title="TypeScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="React"
-    title="React" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Next.js" 
-    title="Next.js"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Bootstrap"
-    title="Bootstrap" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Tailwind" 
-    title="Tailwind"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="SASS" 
-    title="SASS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="PHP" 
-    title="PHP"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Laravel" 
-    title="Laravel"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JQuery" 
-    title="JQuery"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jquery/jquery-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
+<p align="left">
+    <img alt="Git" title="Git" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg">
+    <img alt="Linux" title="Linux" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg">
+    <img alt="Python" title="Python" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg">
+    <img alt="C" title="C" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg">
+</p>
 
-<br/>
-<br/>
+---
 
 ### 📊 Estatísticas
 
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=Larissakich&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
-
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=larissakich&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
-
-</p>
+\<p align="left">
+&#x20;   \<img
+&#x20;       height="180em"
+&#x20;       src="[https://github-readme-stats.vercel.app/api?username=FelpsVM&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br](https://github-readme-stats.vercel.app/api?username=FelpsVM\&show_icons=true\&theme=tokyonight\&include_all_commits=true\&locale=pt-br)"
+&#x20;       alt="Estatísticas do GitHub"
+&#x20;   />
+&#x20;   \<img
+&#x20;       height="180em"
+&#x20;       src="[https://github-readme-stats.vercel.app/api/top-langs/?username=FelpsVM&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9](https://github-readme-stats.vercel.app/api/top-langs/?username=FelpsVM\&theme=tokyonight\&layout=compact\&custom_title=Tecnologias\&langs_count=9)"
+&#x20;       alt="Linguagens mais utilizadas"
+&#x20;   />
+\</p>
