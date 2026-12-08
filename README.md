@@ -2,7 +2,7 @@
 
 **`Desenvolvedor FullStack`**
 
-Me chamo Felipe Vieira Mariano, tenho 16 anos e sou natural de São Paulo. Cursando o Ensino Médio no IFSP, om curso técnico em eletrônica. Atualmente, estou cursando a CS50X. Sou apaixonado por tecnologia, você pode me avaliar e contactar pelas informações presentes abaixo. <a href="mailto:femariano77@outlook.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a><a href="https://instagram.com/felipe_vmariano" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>.
+Me chamo Felipe Vieira Mariano, tenho 16 anos e sou natural de São Paulo. Cursando o Ensino Médio no IFSP, om curso técnico em eletrônica. Atualmente, estou cursando a CS50X. Sou apaixonado por tecnologia, você pode me avaliar e contactar pelas informações presentes ao lado.     <a href="mailto:femariano77@outlook.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a><a href="https://instagram.com/felipe_vmariano" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>.
     <a href="https://github.com/FelpsVM?tab=repositories&sort=stargazers">
         <img 
             alt="Total de estrelas" 
