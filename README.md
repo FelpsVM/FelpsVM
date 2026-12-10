@@ -25,11 +25,3 @@ Estudante de tecnologia, explorando programação, eletrônica e desenvolvimento
 ## 📊 GitHub Stats
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=FelpsVM&theme=dracula&hide_border=true)
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=FelpsVM&theme=dracula&no-frame=true&no-bg=true&row=2&column=3)
-
----
-
-## 📈 Contribuições
-
-![GitHub Contributions](https://ghchart.rshah.org/8b5cf6/FelpsVM)
